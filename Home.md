@@ -4,4 +4,4 @@ Please note that you should be using the same private repo for all your work on 
 
 When you have finished work on one problem set, be sure to merge that work back to master afterwards, and use master to then create the branch for the next problem set.
 
-N.B. This repo should only be shared with course staff.
+N.B. The repo you create should be shared *only* with course staff.
